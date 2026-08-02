@@ -4,13 +4,13 @@ A modern, fully responsive personal developer portfolio built with **React 19**,
 
 ---
 
-## What This Project Does
+## ⏩ What This Project Does
 
 The app renders a single-page portfolio for a MERN stack developer. `App.jsx` is the root component that wraps the entire application in `BrowserRouter`, mounts a global `ElasticCursor`, and defines two routes: the `Home` page and a `Notfound` fallback. The `Home` page (`src/pages/Home.jsx`) composes all portfolio sections in order: `Navbar`, `StarBackground`, `HeroSection`, `AboutSection`, `SkillsSection`, `ProjectsSection`, and `ContactSection`. A `ThemeContext` provides dark/light mode state across the application, and a `ThemeToggle` component exposes the toggle control.
 
 ---
 
-## Features
+## ⏩ Features
 
 **1. Typewriter Role Animation** — `HeroSection.jsx` implements a custom `useTypewriter` hook that cycles through four role strings: `"Full-Stack Developer"`, `"React Enthusiast"`, `"DSA Problem Solver"`, and `"UI/UX Craftsman"`. The hook maintains `display`, `wordIdx`, `charIdx`, and `deleting` state, and uses `setTimeout` recursion to type forward at 80ms per character, pause for 1800ms at full length, then delete at 40ms per character before advancing to the next word. A blinking vertical cursor is rendered inline using a CSS `@keyframes blink` animation.
 
@@ -41,7 +41,7 @@ The app renders a single-page portfolio for a MERN stack developer. `App.jsx` is
 
 ---
 
-## Tech Stack
+## ⏩ Tech Stack
 
 | Technology | Version | Role |
 |---|---|---|
@@ -64,7 +64,7 @@ The app renders a single-page portfolio for a MERN stack developer. `App.jsx` is
 
 ---
 
-## Project Structure
+## ⏩ Project Structure
 
 ```
 New-Portfolio-template/
@@ -117,7 +117,7 @@ New-Portfolio-template/
 
 ---
 
-## Environment Variables
+## ⏩ Environment Variables
 
 The contact form requires three environment variables. Create a `.env` file in the project root:
 
@@ -131,7 +131,7 @@ These are read at build time via `import.meta.env`. You can get these values fro
 
 ---
 
-## How to Run
+## ⏩ How to Run
 
 1. Clone the repository
    ```bash
@@ -165,6 +165,6 @@ These are read at build time via `import.meta.env`. You can get these values fro
 
 ---
 
-## Repository
+## ⏩ Repository
 
 [https://github.com/tripathipawan/New-Portfolio-template](https://github.com/tripathipawan/New-Portfolio-template/tree/main)
